@@ -1,0 +1,266 @@
+
+<html lang="en">
+<head>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Ranchers&family=Chewy&display=swap" rel="stylesheet">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Daily Scoop</title>
+  <!-- Links your external CSS file -->
+  <link rel="stylesheet" href="style.css?v=10">
+</head>
+<body>
+
+  <header class="shop-banner" id="home">
+    <img src="C6YH1qxg.jpeg" alt="A bowl of ice cream and waffle cones against a blue background">
+    <div class="banner-content">
+      
+      <h1>THE DAILY<br>SCOOP</h1>
+      <a class="banner-action" href="#about">Come on in <span aria-hidden="true">↓</span></a>
+    </div>
+    <nav class="banner-actions" aria-label="Quick actions">
+      <button type="button" class="banner-action">Contact Us</button>
+      <button type="button" class="banner-action">My Cart</button>
+    </nav>
+  </header>
+
+  <nav class="section-nav" aria-label="Main navigation">
+    <a href="#about">About Us</a>
+    <a href="#flavors">Our Flavors</a>
+    <a href="#testimonials">Testimonials</a>
+  </nav>
+
+  <main class="page-sections">
+  <section id="about" class="page-section about-section" aria-labelledby="about-title">
+    <div class="section-intro">
+      <p class="section-kicker">Made with love, served with a smile</p>
+      <h2 id="about-title">Neighbors, scooping up flavors</h2>
+    </div>
+    <div class="about-layout">
+      <div class="about-text">
+        <p>At <strong>The Daily Scoop</strong>, we believe in:</p>
+        <ul class="about-values">
+          <li>
+            <strong>Locally Sourced Ingredients</strong>
+            <p>We partner with local farms and artisans to source the freshest dairy and seasonal mix-ins.</p>
+          </li>
+          <li>
+            <strong>Creativity &amp; Quality</strong>
+            <p>We churn every batch from scratch using real, whole ingredients to deliver rich flavor.</p>
+          </li>
+          <li>
+            <strong>Scooping for Good</strong>
+            <p>We host regular fundraisers to support local schools, youth programs, and animal shelters.</p>
+          </li>
+        </ul>
+      </div>
+      <img src="EnN8UdsA.jpeg" alt="Two friends enjoying ice cream cones outdoors">
+    </div>
+    <a class="next-section-link" href="#flavors">Meet the flavors <span aria-hidden="true">↓</span></a>
+  </section>
+
+  <section id="flavors" class="page-section flavors-section" aria-labelledby="flavors-title">
+    <div class="flavors-heading">
+      <p class="section-kicker">Find your new favorite</p>
+      <h2 id="flavors-title">Our Flavors</h2>
+      <p>Tap a scoop to get to know it.</p>
+    </div>
+    <div class="flavor-grid">
+      <button class="flavor-card flavor-vanilla" type="button" data-flavor="Vanilla Bean" aria-label="Show description for Vanilla Bean" aria-pressed="false" onclick="flipFlavorCard(this)">
+        <span class="flavor-card-inner">
+          <span class="flavor-face flavor-front" aria-hidden="false">
+            <span class="flavor-art" aria-hidden="true"><img src="vanilla-bean.png" alt="vanilla ice cream"></span>
+            <span class="flavor-name">Vanilla Bean</span>
+            <span class="flavor-hint">Flip to learn more</span>
+          </span>
+          <span class="flavor-face flavor-back" aria-hidden="true">
+            <span class="flavor-name">Vanilla Bean</span>
+            <span class="flavor-description">Real vanilla beans give this classic its warm aroma and timeless flavor.</span>
+            <span class="flavor-hint">Flip back to see the image</span>
+          </span>
+        </span>
+      </button>
+      <button class="flavor-card flavor-chocolate" type="button" data-flavor="Chocolate Fudge" aria-label="Show description for Chocolate Fudge" aria-pressed="false" onclick="flipFlavorCard(this)">
+        <span class="flavor-card-inner">
+          <span class="flavor-face flavor-front" aria-hidden="false">
+            <span class="flavor-art" aria-hidden="true"><img src="chocolate-icecream.jpg" alt="chocolate ice cream"></span>
+            <span class="flavor-name">Chocolate Fudge</span>
+            <span class="flavor-hint">Flip to learn more</span>
+          </span>
+          <span class="flavor-face flavor-back" aria-hidden="true">
+            <span class="flavor-name">Chocolate Fudge</span>
+            <span class="flavor-description">Dark chocolate ice cream with ribbons of fudge in every scoop.</span>
+            <span class="flavor-hint">Flip back to see the image</span>
+          </span>
+        </span>
+      </button>
+      <button class="flavor-card flavor-strawberry" type="button" data-flavor="Strawberry Swirl" aria-label="Show description for Strawberry Swirl" aria-pressed="false" onclick="flipFlavorCard(this)">
+        <span class="flavor-card-inner">
+          <span class="flavor-face flavor-front" aria-hidden="false">
+            <span class="flavor-art" aria-hidden="true"><img src="strawberry-icecream.jpg" alt="strawberry ice cream with strawberries on the side"></span>
+            <span class="flavor-name">Strawberry Swirl</span>
+            <span class="flavor-hint">Flip to learn more</span>
+          </span>
+          <span class="flavor-face flavor-back" aria-hidden="true">
+            <span class="flavor-name">Strawberry Swirl</span>
+            <span class="flavor-description">Fresh Louisiana strawberries make this a refreshing favorite.</span>
+            <span class="flavor-hint">Flip back to see the image</span>
+          </span>
+        </span>
+      </button>
+      <button class="flavor-card flavor-mint" type="button" data-flavor="Mint Chip" aria-label="Show description for Mint Chip" aria-pressed="false" onclick="flipFlavorCard(this)">
+        <span class="flavor-card-inner">
+          <span class="flavor-face flavor-front" aria-hidden="false">
+            <span class="flavor-art" aria-hidden="true"><img src="mint-icecream.jpg" alt="bowl of mint ice cream with a spoon and mint leaf"></span>
+            <span class="flavor-name">Mint Chip</span>
+            <span class="flavor-hint">Flip to learn more</span>
+          </span>
+          <span class="flavor-face flavor-back" aria-hidden="true">
+            <span class="flavor-name">Mint Chip</span>
+            <span class="flavor-description">Cool mint ice cream dotted with chocolate chips for a satisfying crunch.</span>
+            <span class="flavor-hint">Flip back to see the image</span>
+          </span>
+        </span>
+      </button>
+      <button class="flavor-card flavor-cookies" type="button" data-flavor="Reve Coffee" aria-label="Show description for Cookies and Cream" aria-pressed="false" onclick="flipFlavorCard(this)">
+        <span class="flavor-card-inner">
+          <span class="flavor-face flavor-front" aria-hidden="false">
+            <span class="flavor-art" aria-hidden="true"><img src="coffee-icecream.jpg" alt="ice cream in clear glass with coffee poured over"></span>
+            <span class="flavor-name">Reve Coffee</span>
+            <span class="flavor-hint">Flip to learn more</span>
+          </span>
+          <span class="flavor-face flavor-back" aria-hidden="true">
+            <span class="flavor-name">Reve Coffee</span>
+            <span class="flavor-description">We partnered with a local favorite for a unique take on this yummy classic.</span>
+            <span class="flavor-hint">Flip back to see the image</span>
+          </span>
+        </span>
+      </button>
+      <button class="flavor-card flavor-caramel" type="button" data-flavor="Dogster" aria-label="Show description for Salted Caramel" aria-pressed="false" onclick="flipFlavorCard(this)">
+        <span class="flavor-card-inner">
+          <span class="flavor-face flavor-front" aria-hidden="false">
+            <span class="flavor-art" aria-hidden="true"><img src="Gigi.jpg" alt="Black dog with gold eyebrows looking at the camera"></span>
+            <span class="flavor-name">Dogster</span>
+            <span class="flavor-hint">Flip to learn more</span>
+          </span>
+          <span class="flavor-face flavor-back" aria-hidden="true">
+            <span class="flavor-name">Dogster</span>
+            <span class="flavor-description">Frozen plain greek yogurt and 100% puree pumpkin - because your dog deserves a treat too!</span>
+            <span class="flavor-hint">Flip back to see the image</span>
+          </span>
+        </span>
+      </button>
+    </div>
+    <div class="flavors-next-section">
+  
+      <a class="next-section-link" href="#testimonials">Read our testimonials <span aria-hidden="true">↓</span></a>
+    </div>
+  </section>
+
+  <section id="testimonials" class="page-section testimonials-section" aria-labelledby="testimonials-title">
+    <p class="section-kicker">The sweetest part is sharing</p>
+    <h2 id="testimonials-title">Testimonials</h2>
+    <p class="testimonial-sample-note">Want to share your scoop? Click the link below!</p>
+    <p>Insert feedback link</p>
+    <div class="testimonial-carousel" role="region" aria-label="Sample customer testimonials">
+      <div class="testimonial-viewport">
+        <div class="testimonial-track" id="testimonials-track">
+          <article class="testimonial-card">
+            <img src="EnN8UdsA.jpeg" alt="Friends enjoying ice cream cones outdoors">
+            <div class="testimonial-rating" aria-label="5 out of 5 stars"><span aria-hidden="true">★★★★★</span></div>
+            <blockquote><p>The homemade flavors and friendly service made our afternoon feel extra special.</p></blockquote>
+            <p class="testimonial-name">Maya R.</p>
+          </article>
+          <article class="testimonial-card">
+            <img src="vanilla-bean.png" alt="A scoop of vanilla bean ice cream">
+            <div class="testimonial-rating" aria-label="5 out of 5 stars"><span aria-hidden="true">★★★★★</span></div>
+            <blockquote><p>The vanilla bean was creamy, delicious, and the perfect treat after dinner.</p></blockquote>
+            <p class="testimonial-name">Jordan L.</p>
+          </article>
+          <article class="testimonial-card">
+            <img src="chocolate-icecream.jpg" alt="Chocolate ice cream">
+            <div class="testimonial-rating" aria-label="5 out of 5 stars"><span aria-hidden="true">★★★★★</span></div>
+            <blockquote><p>Rich chocolate and a welcoming neighborhood atmosphere make this shop a new favorite.</p></blockquote>
+            <p class="testimonial-name">Avery M.</p>
+          </article>
+          <article class="testimonial-card">
+            <img src="strawberry-icecream.jpg" alt="Strawberry ice cream with fresh strawberries">
+            <div class="testimonial-rating" aria-label="5 out of 5 stars"><span aria-hidden="true">★★★★★</span></div>
+            <blockquote><p>The strawberry swirl tasted bright and fresh, and every bite put a smile on my face.</p></blockquote>
+            <p class="testimonial-name">Casey T.</p>
+          </article>
+          <article class="testimonial-card">
+            <img src="mint-icecream.jpg" alt="A bowl of mint chocolate chip ice cream">
+            <div class="testimonial-rating" aria-label="5 out of 5 stars"><span aria-hidden="true">★★★★★</span></div>
+            <blockquote><p>The mint chip was delicious, and the staff made us feel right at home.</p></blockquote>
+            <p class="testimonial-name">Riley K.</p>
+          </article>
+        </div>
+      </div>
+      <div class="testimonial-controls">
+        <button class="testimonial-control testimonial-previous" type="button" aria-label="Previous testimonials" aria-controls="testimonials-track" disabled>‹</button>
+        <p class="testimonial-position" aria-live="polite">Showing 1-3 of 5</p>
+        <button class="testimonial-control testimonial-next" type="button" aria-label="Next testimonials" aria-controls="testimonials-track">›</button>
+      </div>
+    </div>
+  </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-main">
+      <section class="footer-brand">
+        <h2>The Daily Scoop</h2>
+        <p>Sweet moments, one scoop at a time.</p>
+        <div class="subscribe-form">
+          <label for="newsletter-email">Get updates on new flavors</label>
+          <div class="subscribe-input">
+            <input id="newsletter-email" type="email" placeholder="Enter your email">
+            <button type="button" aria-label="Subscribe">›</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="footer-column">
+        <h3>Support</h3>
+        <p>Care to leave a comment? Let us know what you think using the <a href="#testimonials">testimonials section</a>!</p>
+      </section>
+
+      <section class="footer-column">
+        <h3>Account</h3>
+        <ul>
+          <li>My Account</li>
+          <li>Login / Register</li>
+          <li>My Cart</li>
+          <li>Wishlist</li>
+        </ul>
+      </section>
+
+      <section class="footer-column">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#flavors">Our Flavors</a></li>
+          <li><a href="#testimonials">Testimonials</a></li>
+          <li>Contact Us</li>
+        </ul>
+      </section>
+
+      <section class="footer-column footer-social">
+        <h3>Stay Connected</h3>
+        <p>Follow us for the latest scoops.</p>
+        <div class="social-icons" aria-label="Social media">
+          <span aria-label="Facebook">f</span>
+          <span aria-label="TikTok">♪</span>
+          <span aria-label="Instagram">◎</span>
+          <span aria-label="LinkedIn">in</span>
+        </div>
+      </section>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 The Daily Scoop. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Links your external JavaScript file -->
+  <script src="script.js"></script>
+</body>
+</html>
